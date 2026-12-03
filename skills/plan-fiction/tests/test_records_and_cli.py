@@ -208,7 +208,7 @@ class RecordContractTests(unittest.TestCase):
                 c.check_receipt(self.canonical, {**self.receipt, "user_acceptance": status}, self.candidate)
 
     def test_old_drive_receipt_fields_are_not_imported(self):
-        for extra in ({"package_version": "NE-1.3.7"}, {"prompt_compilation": "PASS"},
+        for extra in ({"package_version": "UNSUPPORTED_RECORD_FORMAT"}, {"prompt_compilation": "PASS"},
                       {"read_coverage": []}, {"notes": []}, {"user_acceptance": "PENDING"}):
             with self.subTest(extra=extra), self.assertRaises(ValueError):
                 c.check_receipt(self.canonical, {**self.receipt, **extra}, self.candidate)

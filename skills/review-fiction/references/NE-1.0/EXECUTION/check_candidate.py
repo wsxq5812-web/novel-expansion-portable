@@ -1,6 +1,6 @@
 """Validate supplied record links and explicit protection; do not judge prose quality.
 
-Adapted from the Drive NE-1.6.10 check_candidate CLI for the plugin's unchanged
+Adapted from the upstream check_candidate CLI for the unchanged
 NE-1.0 record format. This command reads files and writes no manuscript or record.
 """
 from pathlib import Path

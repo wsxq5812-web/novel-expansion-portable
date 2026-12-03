@@ -1,4 +1,4 @@
-"""Protection regressions adapted from Drive NE-1.6.10; synthetic inputs only."""
+"""Protection regressions adapted from upstream fixtures; synthetic inputs only."""
 from pathlib import Path
 import json,subprocess,sys,tempfile,unittest
 ROOT=Path(__file__).resolve().parents[1]/'references/NE-1.0'

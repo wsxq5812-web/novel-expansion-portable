@@ -1,4 +1,4 @@
-"""State regressions adapted from Drive NE-1.6.10; no manuscript meaning verdict."""
+"""State regressions adapted from upstream fixtures; no manuscript meaning verdict."""
 from pathlib import Path
 import copy
 import sys

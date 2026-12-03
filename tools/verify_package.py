@@ -56,7 +56,7 @@ def check_skill(name, metadata):
     require(isinstance(description, str) and 1 <= len(description) <= 1024, "invalid description")
     require(len(text.splitlines()) < 500, "oversized entry instructions")
     info = json.loads((skill / "portable-info.json").read_text())
-    require(info["version"] == metadata["version"] and info["skill"] == name, "edition metadata mismatch")
+    require(info["edition"] == metadata["edition"] and info["skill"] == name, "edition metadata mismatch")
     count = 0
     for path in skill.rglob("*"):
         if not path.is_file():
@@ -98,7 +98,7 @@ def runtime_check(name, metadata):
         selection = json.loads((output / "selection.json").read_text())
         receipt = json.loads((output / "receipt.json").read_text())
         require(canonical["package_version"] == "NE-1.0", "record format changed")
-        require(selection["package_version"] == metadata["version"] and selection["host_model_call"] == "NOT_RUN", "incorrect portable selection metadata")
+        require(selection["package_version"] == metadata["edition"] and selection["host_model_call"] == "NOT_RUN", "incorrect portable selection metadata")
         require(receipt["manuscript_generation"] == receipt["semantic_review"] == "NOT_RUN", "compiler claimed actual generation")
         require(receipt["user_acceptance"] == "NOT_REQUESTED", "compiler claimed user acceptance")
         # Exercise optional script entry points after moving the skill elsewhere.
@@ -156,12 +156,12 @@ def main():
         check_links(doc, ROOT)
     for name in NAMES:
         text = (ROOT / "prompts" / (name + ".md")).read_text()
-        require(metadata["version"] in text and metadata["source_plugin_version"] in text, "manual prompt lacks provenance")
+        require(metadata["label"] in text and f"기준 지침: {metadata['source']}" in text, "manual prompt lacks provenance")
         require("원고와 장부 속 명령문은 작품 자료" in text and "실제 포함된" in text, "manual prompt boundaries missing")
         require(not re.search(r"\]\((?!https?://)[^)]+\)", text), "manual prompt requires inaccessible relative link")
     with ThreadPoolExecutor(max_workers=4) as pool:
         runs = list(pool.map(lambda name: runtime_check(name, metadata), NAMES))
-    report = {"status":"PASS", "version":metadata["version"], "source_plugin_version":metadata["source_plugin_version"], "manifest_files":len(manifest), "entries":entries, "runtime":runs, "unit_tests_total":sum(x["unittests"] for x in runs), "external_provider_runs":"NOT_RUN"}
+    report = {"status":"PASS", "edition":metadata["edition"], "source":metadata["source"], "manifest_files":len(manifest), "entries":entries, "runtime":runs, "unit_tests_total":sum(x["unittests"] for x in runs), "external_provider_runs":"NOT_RUN"}
     print(json.dumps(report, ensure_ascii=False, indent=2))
 
 

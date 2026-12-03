@@ -37,12 +37,12 @@ def package_directory():
     return ROOT.parents[1]
 
 def plugin_version():
-    """Portable edition version; function name retained for record compatibility."""
+    """Neutral distribution identifier; legacy accessor retained for compatibility."""
     metadata=load_json(package_directory()/'portable-info.json')
-    version=metadata.get('version')
-    if not isinstance(version,str) or not version.strip():
-        raise ValueError('portable-info.json version must be a nonempty string')
-    return version
+    edition=metadata.get('edition')
+    if not isinstance(edition,str) or not edition.strip():
+        raise ValueError('portable-info.json edition must be a nonempty string')
+    return edition
 
 def load_schema(name):
     return load_json(ROOT/'SCHEMA'/name)

@@ -19,8 +19,10 @@ def load_metadata():
     data = json.loads((ROOT / "portable-info.json").read_text(encoding="utf-8"))
     if data["skills"] != list(NAMES):
         raise ValueError("unsupported skill names or order")
-    if not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+-portable\.[0-9]+", data["version"]):
-        raise ValueError("invalid portable edition version")
+    if any(not isinstance(data.get(key), str) or not data[key].strip() for key in ("edition", "label", "source")):
+        raise ValueError("missing distribution identity")
+    if {"version", "source_plugin_version"} & data.keys():
+        raise ValueError("numeric release metadata is not used")
     return data
 
 
@@ -48,7 +50,7 @@ def prompt(name, metadata):
     sources = ["portable-adapter.md", "NE-1.0/MASTER/MASTER.txt", f"workflows/{workflow}.md", *details]
     intro = (
         f"# 소설 내용 확장 외부판 · {label}\n\n"
-        f"외부판 {metadata['version']} / 기준 지침 {metadata['source_plugin_version']}\n\n"
+        f"기준 지침: {metadata['source']}\n\n"
         "이 문서 전체를 현재 모델의 상위 지침 안에서 적용한다. 이후 제공하는 원고와 이번 요청에 사용한다. 아직 원고나 작업이 없으면 임의로 소설을 만들지 않는다.\n"
         "아래에 실제 포함된 필수 문서로 수행하고, 여기에 없는 선택 참고 파일을 읽었다고 보고하지 않는다. 파일·검색·코드·이미지 도구가 없으면 그 작업을 실행했다고 하지 않는다.\n"
         "포함 문서: " + ", ".join(sources) + "\n\n"
@@ -96,7 +98,7 @@ def main():
         (target / "SKILL.md").write_text(entry(text), encoding="utf-8")
         (ROOT / "prompts" / (name + ".md")).write_text(prompt(name, metadata), encoding="utf-8")
     count = write_manifest()
-    print(json.dumps({"status":"BUILT", "version":metadata["version"], "skills":len(NAMES), "manifest_files":count}, ensure_ascii=False))
+    print(json.dumps({"status":"BUILT", "edition":metadata["edition"], "skills":len(NAMES), "manifest_files":count}, ensure_ascii=False))
 
 
 if __name__ == "__main__":

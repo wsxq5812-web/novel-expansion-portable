@@ -1,12 +1,13 @@
 {
   "name": "novel-expansion-portable",
-  "version": "1.8.5-portable.1",
-  "source_plugin_version": "1.8.5",
   "record_format": "NE-1.0",
   "skills": [
     "expand-fiction",
     "revise-fiction",
     "review-fiction",
     "plan-fiction"
-  ]
+  ],
+  "edition": "portable",
+  "label": "소설 내용 확장 외부판",
+  "source": "소설 내용 확장"
 }
