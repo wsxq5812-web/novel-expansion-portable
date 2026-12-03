@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NE-1.0 review",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "run_id",
+    "source_sha256",
+    "input_sha256",
+    "evidence_kind",
+    "candidate_sha256",
+    "reviewer_kind",
+    "gates",
+    "overall"
+  ],
+  "properties": {
+    "run_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "source_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "input_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "evidence_kind": {
+      "type": "string",
+      "enum": [
+        "REAL_MANUSCRIPT",
+        "TEST_FIXTURE"
+      ]
+    },
+    "candidate_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "reviewer_kind": {
+      "type": "string",
+      "enum": [
+        "SELF_REVIEW",
+        "HUMAN_REVIEW"
+      ]
+    },
+    "gates": {
+      "type": "array",
+      "minItems": 12,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "status",
+          "evidence"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "enum": [
+              "G01",
+              "G02",
+              "G03",
+              "G04",
+              "G05",
+              "G06",
+              "G07",
+              "G08",
+              "G09",
+              "G10",
+              "G11",
+              "G12"
+            ]
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "PASS",
+              "FAIL",
+              "HOLD",
+              "NOT_RUN",
+              "NA"
+            ]
+          },
+          "evidence": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "overall": {
+      "type": "string",
+      "enum": [
+        "PASS",
+        "FAIL",
+        "HOLD",
+        "NOT_RUN"
+      ]
+    }
+  }
+}

@@ -1,0 +1,458 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/novel/ne-1.0/input.schema.json",
+  "type": "object",
+  "properties": {
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "work_mode": {
+      "type": "string",
+      "enum": [
+        "EXPAND",
+        "CONTINUE",
+        "REVISE_EXPAND"
+      ]
+    },
+    "expansion_scope": {
+      "type": "string",
+      "enum": [
+        "WITHIN_EVENT",
+        "LINKED_EVENTS",
+        "CONTINUE"
+      ]
+    },
+    "preserve_mode": {
+      "type": "string",
+      "enum": [
+        "KEEP_MEANING",
+        "EXACT_PARAGRAPHS",
+        "REWRITE_ALLOWED"
+      ]
+    },
+    "focus": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "DIALOGUE",
+          "ACTION",
+          "PSYCHOLOGY",
+          "RELATIONSHIP",
+          "EVENT",
+          "BALANCED"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "target_length": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "min_chars": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "max_chars": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "required": [
+            "min_chars",
+            "max_chars"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "target_segment": {
+      "type": "string"
+    },
+    "direction": {
+      "type": "string"
+    },
+    "must_include": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0
+    },
+    "avoid": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0
+    },
+    "locked_facts": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0
+    },
+    "allowed_changes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0
+    },
+    "point_of_view": {
+      "type": "string",
+      "enum": [
+        "INHERIT",
+        "FIRST_PERSON",
+        "THIRD_LIMITED",
+        "OMNISCIENT",
+        "MULTI"
+      ]
+    },
+    "tense": {
+      "type": "string",
+      "enum": [
+        "INHERIT",
+        "PAST",
+        "PRESENT"
+      ]
+    },
+    "real_person_based": {
+      "type": "boolean"
+    },
+    "fiction_notice": {
+      "type": "string",
+      "enum": [
+        "NONE",
+        "SEPARATE_ON_REQUEST",
+        "SEPARATE_ONCE"
+      ]
+    },
+    "output_mode": {
+      "type": "string",
+      "enum": [
+        "BODY_ONLY",
+        "BODY_AND_CHANGES"
+      ]
+    },
+    "revision_level": {
+      "type": "string",
+      "enum": [
+        "PROOFREAD",
+        "LINE_EDIT",
+        "SCENE_REWRITE"
+      ]
+    },
+    "ledger": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "version": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source_coverage": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 0
+            },
+            "characters": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "identity": {
+                    "type": "string"
+                  },
+                  "motives": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "minItems": 0
+                  },
+                  "speech_style": {
+                    "type": "string"
+                  },
+                  "knowledge": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "minItems": 0
+                  },
+                  "locked_fields": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "minItems": 0
+                  },
+                  "real_person_based": {
+                    "type": "boolean"
+                  },
+                  "facts": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "content": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "kind": {
+                          "type": "string",
+                          "enum": [
+                            "PUBLIC_CONFIRMED",
+                            "FICTIONAL",
+                            "UNVERIFIED"
+                          ]
+                        },
+                        "source": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "content",
+                        "kind",
+                        "source"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "minItems": 0
+                  }
+                },
+                "required": [
+                  "id",
+                  "name",
+                  "identity",
+                  "motives",
+                  "speech_style",
+                  "knowledge",
+                  "locked_fields",
+                  "real_person_based",
+                  "facts"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 0
+            },
+            "facts": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "content": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "certainty": {
+                    "type": "string",
+                    "enum": [
+                      "CONFIRMED",
+                      "INFERRED",
+                      "UNKNOWN"
+                    ]
+                  },
+                  "evidence": {
+                    "type": "string"
+                  },
+                  "locked": {
+                    "type": "boolean"
+                  }
+                },
+                "required": [
+                  "id",
+                  "content",
+                  "certainty",
+                  "evidence",
+                  "locked"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 0
+            },
+            "events": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "time": {
+                    "type": "string"
+                  },
+                  "location": {
+                    "type": "string"
+                  },
+                  "characters": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "minItems": 0
+                  },
+                  "cause": {
+                    "type": "string"
+                  },
+                  "result": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "id",
+                  "time",
+                  "location",
+                  "characters",
+                  "cause",
+                  "result"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 0
+            },
+            "relationships": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "from": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "to": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "state": {
+                    "type": "string"
+                  },
+                  "cause": {
+                    "type": "string"
+                  },
+                  "last_event": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "from",
+                  "to",
+                  "state",
+                  "cause",
+                  "last_event"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 0
+            },
+            "unresolved": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "content": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "state": {
+                    "type": "string",
+                    "enum": [
+                      "OPEN",
+                      "PROGRESSED",
+                      "RESOLVED",
+                      "DEFERRED"
+                    ]
+                  },
+                  "related_events": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "minItems": 0
+                  }
+                },
+                "required": [
+                  "id",
+                  "content",
+                  "state",
+                  "related_events"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 0
+            },
+            "proposed_changes": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 0
+            }
+          },
+          "required": [
+            "version",
+            "source_coverage",
+            "characters",
+            "facts",
+            "events",
+            "relationships",
+            "unresolved",
+            "proposed_changes"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "run_id",
+    "source_text"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,419 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "NE-1.1"
+    },
+    "work_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\S+$"
+    },
+    "branch_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\S+$"
+    },
+    "parent_branch_id": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^\\S+$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "fork_scene_id": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^\\S+$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "allowed_changes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\S+$"
+          },
+          "work_id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\S+$"
+          },
+          "branch_id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\S+$"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "MANUSCRIPT",
+              "USER_SETTING",
+              "CANDIDATE"
+            ]
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "coverage": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "required": [
+          "id",
+          "work_id",
+          "branch_id",
+          "kind",
+          "locator",
+          "coverage"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "characters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\S+$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "required": [
+          "id",
+          "name"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "scenes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\S+$"
+          },
+          "order": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "story_time": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "order",
+          "story_time"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "states": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\S+$"
+          },
+          "subject": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\S+$"
+          },
+          "target": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^\\S+$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "dimension": {
+            "type": "string",
+            "enum": [
+              "BODY",
+              "CONDITION",
+              "ADAPTATION",
+              "EMOTION",
+              "VOICE",
+              "KNOWLEDGE",
+              "RELATIONSHIP",
+              "WORLD"
+            ]
+          },
+          "aspect": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "value": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "certainty": {
+            "type": "string",
+            "enum": [
+              "CONFIRMED",
+              "INFERRED",
+              "UNKNOWN"
+            ]
+          },
+          "adoption": {
+            "type": "string",
+            "enum": [
+              "ACCEPTED",
+              "PROPOSED"
+            ]
+          },
+          "scene_id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\S+$"
+          },
+          "phase": {
+            "type": "string",
+            "enum": [
+              "ENTRY",
+              "EXIT"
+            ]
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^\\S+$"
+            },
+            "uniqueItems": true
+          },
+          "previous_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^\\S+$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "change_cause": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "persistence": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "change_condition": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "inherited": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "id",
+          "subject",
+          "target",
+          "dimension",
+          "aspect",
+          "value",
+          "certainty",
+          "adoption",
+          "scene_id",
+          "phase",
+          "evidence_ids",
+          "previous_id",
+          "change_cause",
+          "persistence",
+          "change_condition",
+          "inherited"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "threads": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\S+$"
+          },
+          "thread_id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\S+$"
+          },
+          "scene_id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\S+$"
+          },
+          "stage": {
+            "type": "string",
+            "enum": [
+              "PLANTED",
+              "REINFORCED",
+              "REFRAMED",
+              "PAYOFF",
+              "DEFERRED"
+            ]
+          },
+          "reader_known": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "prerequisites": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^\\S+$"
+            },
+            "uniqueItems": true
+          },
+          "previous_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^\\S+$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "adoption": {
+            "type": "string",
+            "enum": [
+              "ACCEPTED",
+              "PROPOSED"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "thread_id",
+          "scene_id",
+          "stage",
+          "reader_known",
+          "prerequisites",
+          "evidence_ids",
+          "previous_id",
+          "adoption"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "work_id",
+    "branch_id",
+    "parent_branch_id",
+    "fork_scene_id",
+    "allowed_changes",
+    "sources",
+    "characters",
+    "scenes",
+    "states",
+    "threads"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,8 @@
+{
+  "work_mode": "EXPAND",
+  "expansion_scope": "WITHIN_EVENT",
+  "preserve_mode": "KEEP_MEANING",
+  "focus": [
+    "BALANCED"
+  ]
+}

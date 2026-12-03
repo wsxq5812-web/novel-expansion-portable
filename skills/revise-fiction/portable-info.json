@@ -1,0 +1,13 @@
+{
+  "name": "novel-expansion-portable",
+  "version": "1.8.4-portable.1",
+  "source_plugin_version": "1.8.4",
+  "record_format": "NE-1.0",
+  "skills": [
+    "expand-fiction",
+    "revise-fiction",
+    "review-fiction",
+    "plan-fiction"
+  ],
+  "skill": "revise-fiction"
+}

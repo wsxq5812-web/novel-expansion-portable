@@ -1,0 +1,13 @@
+{
+  "schema_version": "NE-1.1",
+  "work_id": "REPLACE_WORK_ID",
+  "branch_id": "main",
+  "parent_branch_id": null,
+  "fork_scene_id": null,
+  "allowed_changes": [],
+  "sources": [],
+  "characters": [],
+  "scenes": [],
+  "states": [],
+  "threads": []
+}

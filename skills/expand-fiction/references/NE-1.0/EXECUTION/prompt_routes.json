@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "layout": "plugin",
+  "common": [
+    "MASTER/MASTER.txt"
+  ],
+  "tasks": {
+    "general": [
+      "../workflows/dispatch.md"
+    ],
+    "expand": [
+      "../workflows/writing.md",
+      "MODULES/01_장면과사건_확장.md",
+      "MODULES/05_시점과문체.md",
+      "../writing-note.md"
+    ],
+    "continue": [
+      "../workflows/writing.md",
+      "MODULES/01_장면과사건_확장.md",
+      "MODULES/05_시점과문체.md",
+      "../writing-note.md"
+    ],
+    "revise": [
+      "../workflows/revision.md",
+      "MODULES/05_시점과문체.md",
+      "MODULES/08_퇴고와원문보존.md",
+      "../writing-note.md"
+    ],
+    "brainstorm": [
+      "../workflows/planning.md",
+      "../NE-1.1/narrative-modes.md"
+    ],
+    "review": [
+      "../workflows/review.md",
+      "VALIDATION/작품_의미검수표.md"
+    ],
+    "title": [
+      "../workflows/planning.md"
+    ],
+    "summary": [
+      "../workflows/planning.md",
+      "REFERENCE/설정장부_작성법.md",
+      "../NE-1.1/state-ledger.md"
+    ],
+    "branch": [
+      "../workflows/writing.md",
+      "../NE-1.1/narrative-modes.md",
+      "../NE-1.1/state-ledger.md",
+      "MODULES/05_시점과문체.md",
+      "../writing-note.md"
+    ],
+    "continuity": [
+      "../workflows/review.md",
+      "../NE-1.1/continuity-review.md",
+      "../NE-1.1/state-ledger.md",
+      "MODULES/06_연속성과장편기억.md"
+    ],
+    "body": [
+      "MODULES/03_심리와감각.md",
+      "MODULES/02_대화와서브텍스트.md",
+      "../NE-1.1/character-continuity.md",
+      "../NE-1.2/bbw-wg.md",
+      "../NE-1.2/feature-guide.md",
+      "../NE-1.2/profile-template.md",
+      "../NE-1.2/review.md",
+      "MODULES/05_시점과문체.md"
+    ],
+    "extra": [
+      "../NE-1.3/feature-guide.md",
+      "../NE-1.3/records-and-review.md",
+      "../NE-1.3/evidence-search.md"
+    ],
+    "sound": [
+      "MODULES/02_대화와서브텍스트.md"
+    ],
+    "illustrations": [
+      "../illustrations.md"
+    ],
+    "manuscript-review": [
+      "../workflows/review.md",
+      "VALIDATION/작품_의미검수표.md"
+    ],
+    "reader-plan": [
+      "../workflows/planning.md",
+      "MODULES/07_속도와복선.md",
+      "../NE-1.2/feature-guide.md",
+      "../NE-1.6/reader-plan.md"
+    ],
+    "voice-review": [
+      "../workflows/review.md",
+      "MODULES/05_시점과문체.md",
+      "MODULES/08_퇴고와원문보존.md",
+      "../NE-1.6/voice-review.md"
+    ],
+    "description-review": [
+      "../workflows/review.md",
+      "MODULES/03_심리와감각.md",
+      "../NE-1.6/description-review.md"
+    ],
+    "cast-review": [
+      "../workflows/review.md",
+      "MODULES/05_시점과문체.md",
+      "../NE-1.1/character-continuity.md",
+      "../NE-1.6/cast-review.md"
+    ],
+    "editorial-handoff": [
+      "../workflows/dispatch.md",
+      "../NE-1.6/editorial-handoff.md"
+    ],
+    "messages": [
+      "../message-layout.md"
+    ]
+  }
+}
