@@ -32,7 +32,8 @@
     ],
     "review": [
       "../workflows/review.md",
-      "VALIDATION/작품_의미검수표.md"
+      "VALIDATION/작품_의미검수표.md",
+      "MODULES/05_시점과문체.md"
     ],
     "title": [
       "../workflows/planning.md"
@@ -78,7 +79,8 @@
     ],
     "manuscript-review": [
       "../workflows/review.md",
-      "VALIDATION/작품_의미검수표.md"
+      "VALIDATION/작품_의미검수표.md",
+      "MODULES/05_시점과문체.md"
     ],
     "reader-plan": [
       "../workflows/planning.md",
@@ -95,7 +97,8 @@
     "description-review": [
       "../workflows/review.md",
       "MODULES/03_심리와감각.md",
-      "../NE-1.6/description-review.md"
+      "../NE-1.6/description-review.md",
+      "MODULES/05_시점과문체.md"
     ],
     "cast-review": [
       "../workflows/review.md",
