@@ -1,11 +1,11 @@
 2801e740281afc34cb702dc2db14f277f822473035536682ba8f14f7a5eb917c  .gitignore
-becacf049f50917452b810fcafaf278ccbbb14124a982f7f1a1166ce0dc45f09  README.md
+65aa256592871e61fdccef20e7812d30d2d92d41b42bf25ee45c0a11caec50c6  README.md
 2e0249286db3fdbf663e7f8f09e547f19f4601d8153f7554df0bda33598e1f05  WORKFLOW.md
 8a0c8d7af12d8bacb476028917330cfe0b7e25208a70bf791cb82c66479a9924  portable-info.json
-bd1dabe4d937f8cd567c7a83dd25d81607fc9b347b7cefec3767e6a3c31f7710  prompts/expand-fiction.md
-624de586dc1d9585d8b0c3151c29ae9682f35f13555ba7377ef7021d34e2cdaf  prompts/plan-fiction.md
-cd5d389b3e0f25487451a2ba992dcb37575c0e49bb9293e655483c82503cce49  prompts/review-fiction.md
-52e57218d7b17cab00037701a49ab6f4c2ab90beb6003dcb4ddfc58263fe342f  prompts/revise-fiction.md
+f8926623b82e78cfc7c35e9d202a8dd942e3db8e96f5933b461eac3ef02b0f14  prompts/expand-fiction.md
+c6a053e1e202772c5af942c56d448099c51be0c9bd19c74c17440b9034b2eed8  prompts/plan-fiction.md
+e5745be2ccfe0521ff7b176fa2386cb6a026a46dc87906af0d06e59b30e242cc  prompts/review-fiction.md
+4a9048db4b0283d1c82309d0f4f53a6a400b31d7647b4b11ab008c238dcdfc03  prompts/revise-fiction.md
 4d4b28daa6a9ec6550021f2bedbf09397ad050f34d8e919a10cfd6bf5ac62623  skills/expand-fiction/SKILL.md
 7bf5798a526926ec483a51ba8707eddcb64ca712e2170a37489cfbe57ada621b  skills/expand-fiction/assets/message-bubbles.html
 a1db2afc3e81711b77340b8ae5dd641e898008ee8915669a29c8d7bcecd8fab9  skills/expand-fiction/portable-info.json
@@ -15,7 +15,7 @@ a1db2afc3e81711b77340b8ae5dd641e898008ee8915669a29c8d7bcecd8fab9  skills/expand-
 1d6b7257271d8edd2e37cb7b6b6e09b1a37438720eb419d3e015b34c33786152  skills/expand-fiction/references/NE-1.0/EXECUTION/contract.py
 bf52cc1497ca33a3c1927176a41c641d32fba8fd19552805458322423ae653e8  skills/expand-fiction/references/NE-1.0/EXECUTION/prompt_routes.json
 0e9b85f5b78614ed8352476de7ac8b48664a1dfa38395190da9f2338a1cec6b7  skills/expand-fiction/references/NE-1.0/EXECUTION/실행절차.md
-d24afe70b8e02f75b92d0c1b3b66b5d6b0b754e355a839ec0add9991ebfd8eb1  skills/expand-fiction/references/NE-1.0/MASTER/MASTER.txt
+5d426fb3c6dc0c4e572f7af66b5495dfbfb0bea7837d7cf889d57193e834871e  skills/expand-fiction/references/NE-1.0/MASTER/MASTER.txt
 4303b832d2349f368ae3a530f110443b5265c738930db3b54ae1a7a4556db058  skills/expand-fiction/references/NE-1.0/MASTER/규칙우선순위.md
 a7321cd719e71d0fd60d835bc613646e608241fbcec1844865e23eac4941dee2  skills/expand-fiction/references/NE-1.0/MODULES/01_장면과사건_확장.md
 ce3c25b691275e09d6f1210f4c8d69d1cebabf584d13996486962bc674c9ead1  skills/expand-fiction/references/NE-1.0/MODULES/02_대화와서브텍스트.md
@@ -63,7 +63,7 @@ d8cb16f125685d0e864091708d841d3974e9434acc07bc569a62b9a6f1c59093  skills/expand-
 b2ff2ad0bb185c1c3e9d93e614f52380666149809bc9f8e63e34e202ac53130e  skills/expand-fiction/references/NE-1.6/cast-review.md
 8893678848767be2956adf1435e22e95ec2de30cf08230f9d4c34c39d84deec6  skills/expand-fiction/references/NE-1.6/description-review.md
 2aa69133ab2f534ef41e162a8810e98ccf7e230b440f105d271a151d18d90232  skills/expand-fiction/references/NE-1.6/editorial-handoff.md
-82c7374361a383463f9accf52fd353ab8cf3266989f068408593b14b4803d2d0  skills/expand-fiction/references/NE-1.6/reader-plan.md
+22284eb70ddfd4907c2bccb54bd80c946c6c5740cd34296f59bcc19d98dcf0ff  skills/expand-fiction/references/NE-1.6/reader-plan.md
 8399e9d862a109713041d4568d0c06cd231316f2d758a1d9072ecc6fbc7e8c11  skills/expand-fiction/references/NE-1.6/tone-review.md
 f8ec9ea5686cbb5105a1e68befcbeb1faf16e757b02a82ca9cb5b05fa2426850  skills/expand-fiction/references/NE-1.6/voice-review.md
 5f24ade10a7cb8a98ed26b008d1b5ecc494c976ba26cc241a9be62e5f048cfad  skills/expand-fiction/references/guide.md
@@ -71,7 +71,7 @@ fd773b721b3016d2424dfa3e9aaad3822e27ea0202ae3151046b381c14ba78a1  skills/expand-
 f47cd7110c38b781c518201fbb7c166aaa92523074d01259f011feff6dae7d74  skills/expand-fiction/references/message-layout.md
 32ce91d0217a627fd87e15a8c8443bb85b845fa94f3d07c62d4a8e3697bf6d52  skills/expand-fiction/references/portable-adapter.md
 d1bf404b078269583feb24e16134154434f1fe5ccd01539b1dbdd5bf67e52642  skills/expand-fiction/references/workflows/dispatch.md
-9c6eccb673856377e08d5f3552c3f3b948713778725fc869903909d86067582b  skills/expand-fiction/references/workflows/planning.md
+ed8ac25828bac75164338e1aa7f44eb2401bf578aba908cd0c762f55df17a94c  skills/expand-fiction/references/workflows/planning.md
 31559f7f41303f5ee374216967aad90646c65c2719a632ce675f0ac15d192e2c  skills/expand-fiction/references/workflows/review.md
 90e15d39e438f437ef4ec700991ab419c19bbc62943187232fb45fb468b18606  skills/expand-fiction/references/workflows/revision.md
 6abfc8908898c32dd18e78c6a3bdf627a9c7bde2e182ab56422e5fd49181243c  skills/expand-fiction/references/workflows/writing.md
@@ -93,7 +93,7 @@ dd11269f796d285e371fb104b16370eb6f69f3c727f72631b4d031e5ab47a4f3  skills/expand-
 1d6b7257271d8edd2e37cb7b6b6e09b1a37438720eb419d3e015b34c33786152  skills/plan-fiction/references/NE-1.0/EXECUTION/contract.py
 bf52cc1497ca33a3c1927176a41c641d32fba8fd19552805458322423ae653e8  skills/plan-fiction/references/NE-1.0/EXECUTION/prompt_routes.json
 0e9b85f5b78614ed8352476de7ac8b48664a1dfa38395190da9f2338a1cec6b7  skills/plan-fiction/references/NE-1.0/EXECUTION/실행절차.md
-d24afe70b8e02f75b92d0c1b3b66b5d6b0b754e355a839ec0add9991ebfd8eb1  skills/plan-fiction/references/NE-1.0/MASTER/MASTER.txt
+5d426fb3c6dc0c4e572f7af66b5495dfbfb0bea7837d7cf889d57193e834871e  skills/plan-fiction/references/NE-1.0/MASTER/MASTER.txt
 4303b832d2349f368ae3a530f110443b5265c738930db3b54ae1a7a4556db058  skills/plan-fiction/references/NE-1.0/MASTER/규칙우선순위.md
 a7321cd719e71d0fd60d835bc613646e608241fbcec1844865e23eac4941dee2  skills/plan-fiction/references/NE-1.0/MODULES/01_장면과사건_확장.md
 ce3c25b691275e09d6f1210f4c8d69d1cebabf584d13996486962bc674c9ead1  skills/plan-fiction/references/NE-1.0/MODULES/02_대화와서브텍스트.md
@@ -141,7 +141,7 @@ d8cb16f125685d0e864091708d841d3974e9434acc07bc569a62b9a6f1c59093  skills/plan-fi
 b2ff2ad0bb185c1c3e9d93e614f52380666149809bc9f8e63e34e202ac53130e  skills/plan-fiction/references/NE-1.6/cast-review.md
 8893678848767be2956adf1435e22e95ec2de30cf08230f9d4c34c39d84deec6  skills/plan-fiction/references/NE-1.6/description-review.md
 2aa69133ab2f534ef41e162a8810e98ccf7e230b440f105d271a151d18d90232  skills/plan-fiction/references/NE-1.6/editorial-handoff.md
-82c7374361a383463f9accf52fd353ab8cf3266989f068408593b14b4803d2d0  skills/plan-fiction/references/NE-1.6/reader-plan.md
+22284eb70ddfd4907c2bccb54bd80c946c6c5740cd34296f59bcc19d98dcf0ff  skills/plan-fiction/references/NE-1.6/reader-plan.md
 8399e9d862a109713041d4568d0c06cd231316f2d758a1d9072ecc6fbc7e8c11  skills/plan-fiction/references/NE-1.6/tone-review.md
 f8ec9ea5686cbb5105a1e68befcbeb1faf16e757b02a82ca9cb5b05fa2426850  skills/plan-fiction/references/NE-1.6/voice-review.md
 5f24ade10a7cb8a98ed26b008d1b5ecc494c976ba26cc241a9be62e5f048cfad  skills/plan-fiction/references/guide.md
@@ -149,7 +149,7 @@ fd773b721b3016d2424dfa3e9aaad3822e27ea0202ae3151046b381c14ba78a1  skills/plan-fi
 f47cd7110c38b781c518201fbb7c166aaa92523074d01259f011feff6dae7d74  skills/plan-fiction/references/message-layout.md
 32ce91d0217a627fd87e15a8c8443bb85b845fa94f3d07c62d4a8e3697bf6d52  skills/plan-fiction/references/portable-adapter.md
 d1bf404b078269583feb24e16134154434f1fe5ccd01539b1dbdd5bf67e52642  skills/plan-fiction/references/workflows/dispatch.md
-9c6eccb673856377e08d5f3552c3f3b948713778725fc869903909d86067582b  skills/plan-fiction/references/workflows/planning.md
+ed8ac25828bac75164338e1aa7f44eb2401bf578aba908cd0c762f55df17a94c  skills/plan-fiction/references/workflows/planning.md
 31559f7f41303f5ee374216967aad90646c65c2719a632ce675f0ac15d192e2c  skills/plan-fiction/references/workflows/review.md
 90e15d39e438f437ef4ec700991ab419c19bbc62943187232fb45fb468b18606  skills/plan-fiction/references/workflows/revision.md
 6abfc8908898c32dd18e78c6a3bdf627a9c7bde2e182ab56422e5fd49181243c  skills/plan-fiction/references/workflows/writing.md
@@ -171,7 +171,7 @@ bb7752be91a7d9f894993db431467b6d9440fb0cebe6225b0103127788dc8887  skills/review-
 1d6b7257271d8edd2e37cb7b6b6e09b1a37438720eb419d3e015b34c33786152  skills/review-fiction/references/NE-1.0/EXECUTION/contract.py
 bf52cc1497ca33a3c1927176a41c641d32fba8fd19552805458322423ae653e8  skills/review-fiction/references/NE-1.0/EXECUTION/prompt_routes.json
 0e9b85f5b78614ed8352476de7ac8b48664a1dfa38395190da9f2338a1cec6b7  skills/review-fiction/references/NE-1.0/EXECUTION/실행절차.md
-d24afe70b8e02f75b92d0c1b3b66b5d6b0b754e355a839ec0add9991ebfd8eb1  skills/review-fiction/references/NE-1.0/MASTER/MASTER.txt
+5d426fb3c6dc0c4e572f7af66b5495dfbfb0bea7837d7cf889d57193e834871e  skills/review-fiction/references/NE-1.0/MASTER/MASTER.txt
 4303b832d2349f368ae3a530f110443b5265c738930db3b54ae1a7a4556db058  skills/review-fiction/references/NE-1.0/MASTER/규칙우선순위.md
 a7321cd719e71d0fd60d835bc613646e608241fbcec1844865e23eac4941dee2  skills/review-fiction/references/NE-1.0/MODULES/01_장면과사건_확장.md
 ce3c25b691275e09d6f1210f4c8d69d1cebabf584d13996486962bc674c9ead1  skills/review-fiction/references/NE-1.0/MODULES/02_대화와서브텍스트.md
@@ -219,7 +219,7 @@ d8cb16f125685d0e864091708d841d3974e9434acc07bc569a62b9a6f1c59093  skills/review-
 b2ff2ad0bb185c1c3e9d93e614f52380666149809bc9f8e63e34e202ac53130e  skills/review-fiction/references/NE-1.6/cast-review.md
 8893678848767be2956adf1435e22e95ec2de30cf08230f9d4c34c39d84deec6  skills/review-fiction/references/NE-1.6/description-review.md
 2aa69133ab2f534ef41e162a8810e98ccf7e230b440f105d271a151d18d90232  skills/review-fiction/references/NE-1.6/editorial-handoff.md
-82c7374361a383463f9accf52fd353ab8cf3266989f068408593b14b4803d2d0  skills/review-fiction/references/NE-1.6/reader-plan.md
+22284eb70ddfd4907c2bccb54bd80c946c6c5740cd34296f59bcc19d98dcf0ff  skills/review-fiction/references/NE-1.6/reader-plan.md
 8399e9d862a109713041d4568d0c06cd231316f2d758a1d9072ecc6fbc7e8c11  skills/review-fiction/references/NE-1.6/tone-review.md
 f8ec9ea5686cbb5105a1e68befcbeb1faf16e757b02a82ca9cb5b05fa2426850  skills/review-fiction/references/NE-1.6/voice-review.md
 5f24ade10a7cb8a98ed26b008d1b5ecc494c976ba26cc241a9be62e5f048cfad  skills/review-fiction/references/guide.md
@@ -227,7 +227,7 @@ fd773b721b3016d2424dfa3e9aaad3822e27ea0202ae3151046b381c14ba78a1  skills/review-
 f47cd7110c38b781c518201fbb7c166aaa92523074d01259f011feff6dae7d74  skills/review-fiction/references/message-layout.md
 32ce91d0217a627fd87e15a8c8443bb85b845fa94f3d07c62d4a8e3697bf6d52  skills/review-fiction/references/portable-adapter.md
 d1bf404b078269583feb24e16134154434f1fe5ccd01539b1dbdd5bf67e52642  skills/review-fiction/references/workflows/dispatch.md
-9c6eccb673856377e08d5f3552c3f3b948713778725fc869903909d86067582b  skills/review-fiction/references/workflows/planning.md
+ed8ac25828bac75164338e1aa7f44eb2401bf578aba908cd0c762f55df17a94c  skills/review-fiction/references/workflows/planning.md
 31559f7f41303f5ee374216967aad90646c65c2719a632ce675f0ac15d192e2c  skills/review-fiction/references/workflows/review.md
 90e15d39e438f437ef4ec700991ab419c19bbc62943187232fb45fb468b18606  skills/review-fiction/references/workflows/revision.md
 6abfc8908898c32dd18e78c6a3bdf627a9c7bde2e182ab56422e5fd49181243c  skills/review-fiction/references/workflows/writing.md
@@ -249,7 +249,7 @@ dd11269f796d285e371fb104b16370eb6f69f3c727f72631b4d031e5ab47a4f3  skills/review-
 1d6b7257271d8edd2e37cb7b6b6e09b1a37438720eb419d3e015b34c33786152  skills/revise-fiction/references/NE-1.0/EXECUTION/contract.py
 bf52cc1497ca33a3c1927176a41c641d32fba8fd19552805458322423ae653e8  skills/revise-fiction/references/NE-1.0/EXECUTION/prompt_routes.json
 0e9b85f5b78614ed8352476de7ac8b48664a1dfa38395190da9f2338a1cec6b7  skills/revise-fiction/references/NE-1.0/EXECUTION/실행절차.md
-d24afe70b8e02f75b92d0c1b3b66b5d6b0b754e355a839ec0add9991ebfd8eb1  skills/revise-fiction/references/NE-1.0/MASTER/MASTER.txt
+5d426fb3c6dc0c4e572f7af66b5495dfbfb0bea7837d7cf889d57193e834871e  skills/revise-fiction/references/NE-1.0/MASTER/MASTER.txt
 4303b832d2349f368ae3a530f110443b5265c738930db3b54ae1a7a4556db058  skills/revise-fiction/references/NE-1.0/MASTER/규칙우선순위.md
 a7321cd719e71d0fd60d835bc613646e608241fbcec1844865e23eac4941dee2  skills/revise-fiction/references/NE-1.0/MODULES/01_장면과사건_확장.md
 ce3c25b691275e09d6f1210f4c8d69d1cebabf584d13996486962bc674c9ead1  skills/revise-fiction/references/NE-1.0/MODULES/02_대화와서브텍스트.md
@@ -297,7 +297,7 @@ d8cb16f125685d0e864091708d841d3974e9434acc07bc569a62b9a6f1c59093  skills/revise-
 b2ff2ad0bb185c1c3e9d93e614f52380666149809bc9f8e63e34e202ac53130e  skills/revise-fiction/references/NE-1.6/cast-review.md
 8893678848767be2956adf1435e22e95ec2de30cf08230f9d4c34c39d84deec6  skills/revise-fiction/references/NE-1.6/description-review.md
 2aa69133ab2f534ef41e162a8810e98ccf7e230b440f105d271a151d18d90232  skills/revise-fiction/references/NE-1.6/editorial-handoff.md
-82c7374361a383463f9accf52fd353ab8cf3266989f068408593b14b4803d2d0  skills/revise-fiction/references/NE-1.6/reader-plan.md
+22284eb70ddfd4907c2bccb54bd80c946c6c5740cd34296f59bcc19d98dcf0ff  skills/revise-fiction/references/NE-1.6/reader-plan.md
 8399e9d862a109713041d4568d0c06cd231316f2d758a1d9072ecc6fbc7e8c11  skills/revise-fiction/references/NE-1.6/tone-review.md
 f8ec9ea5686cbb5105a1e68befcbeb1faf16e757b02a82ca9cb5b05fa2426850  skills/revise-fiction/references/NE-1.6/voice-review.md
 5f24ade10a7cb8a98ed26b008d1b5ecc494c976ba26cc241a9be62e5f048cfad  skills/revise-fiction/references/guide.md
@@ -305,7 +305,7 @@ fd773b721b3016d2424dfa3e9aaad3822e27ea0202ae3151046b381c14ba78a1  skills/revise-
 f47cd7110c38b781c518201fbb7c166aaa92523074d01259f011feff6dae7d74  skills/revise-fiction/references/message-layout.md
 32ce91d0217a627fd87e15a8c8443bb85b845fa94f3d07c62d4a8e3697bf6d52  skills/revise-fiction/references/portable-adapter.md
 d1bf404b078269583feb24e16134154434f1fe5ccd01539b1dbdd5bf67e52642  skills/revise-fiction/references/workflows/dispatch.md
-9c6eccb673856377e08d5f3552c3f3b948713778725fc869903909d86067582b  skills/revise-fiction/references/workflows/planning.md
+ed8ac25828bac75164338e1aa7f44eb2401bf578aba908cd0c762f55df17a94c  skills/revise-fiction/references/workflows/planning.md
 31559f7f41303f5ee374216967aad90646c65c2719a632ce675f0ac15d192e2c  skills/revise-fiction/references/workflows/review.md
 90e15d39e438f437ef4ec700991ab419c19bbc62943187232fb45fb468b18606  skills/revise-fiction/references/workflows/revision.md
 6abfc8908898c32dd18e78c6a3bdf627a9c7bde2e182ab56422e5fd49181243c  skills/revise-fiction/references/workflows/writing.md
@@ -325,7 +325,7 @@ dd11269f796d285e371fb104b16370eb6f69f3c727f72631b4d031e5ab47a4f3  skills/revise-
 1d6b7257271d8edd2e37cb7b6b6e09b1a37438720eb419d3e015b34c33786152  src/common/references/NE-1.0/EXECUTION/contract.py
 bf52cc1497ca33a3c1927176a41c641d32fba8fd19552805458322423ae653e8  src/common/references/NE-1.0/EXECUTION/prompt_routes.json
 0e9b85f5b78614ed8352476de7ac8b48664a1dfa38395190da9f2338a1cec6b7  src/common/references/NE-1.0/EXECUTION/실행절차.md
-d24afe70b8e02f75b92d0c1b3b66b5d6b0b754e355a839ec0add9991ebfd8eb1  src/common/references/NE-1.0/MASTER/MASTER.txt
+5d426fb3c6dc0c4e572f7af66b5495dfbfb0bea7837d7cf889d57193e834871e  src/common/references/NE-1.0/MASTER/MASTER.txt
 4303b832d2349f368ae3a530f110443b5265c738930db3b54ae1a7a4556db058  src/common/references/NE-1.0/MASTER/규칙우선순위.md
 a7321cd719e71d0fd60d835bc613646e608241fbcec1844865e23eac4941dee2  src/common/references/NE-1.0/MODULES/01_장면과사건_확장.md
 ce3c25b691275e09d6f1210f4c8d69d1cebabf584d13996486962bc674c9ead1  src/common/references/NE-1.0/MODULES/02_대화와서브텍스트.md
@@ -373,7 +373,7 @@ d8cb16f125685d0e864091708d841d3974e9434acc07bc569a62b9a6f1c59093  src/common/ref
 b2ff2ad0bb185c1c3e9d93e614f52380666149809bc9f8e63e34e202ac53130e  src/common/references/NE-1.6/cast-review.md
 8893678848767be2956adf1435e22e95ec2de30cf08230f9d4c34c39d84deec6  src/common/references/NE-1.6/description-review.md
 2aa69133ab2f534ef41e162a8810e98ccf7e230b440f105d271a151d18d90232  src/common/references/NE-1.6/editorial-handoff.md
-82c7374361a383463f9accf52fd353ab8cf3266989f068408593b14b4803d2d0  src/common/references/NE-1.6/reader-plan.md
+22284eb70ddfd4907c2bccb54bd80c946c6c5740cd34296f59bcc19d98dcf0ff  src/common/references/NE-1.6/reader-plan.md
 8399e9d862a109713041d4568d0c06cd231316f2d758a1d9072ecc6fbc7e8c11  src/common/references/NE-1.6/tone-review.md
 f8ec9ea5686cbb5105a1e68befcbeb1faf16e757b02a82ca9cb5b05fa2426850  src/common/references/NE-1.6/voice-review.md
 5f24ade10a7cb8a98ed26b008d1b5ecc494c976ba26cc241a9be62e5f048cfad  src/common/references/guide.md
@@ -381,7 +381,7 @@ fd773b721b3016d2424dfa3e9aaad3822e27ea0202ae3151046b381c14ba78a1  src/common/ref
 f47cd7110c38b781c518201fbb7c166aaa92523074d01259f011feff6dae7d74  src/common/references/message-layout.md
 32ce91d0217a627fd87e15a8c8443bb85b845fa94f3d07c62d4a8e3697bf6d52  src/common/references/portable-adapter.md
 d1bf404b078269583feb24e16134154434f1fe5ccd01539b1dbdd5bf67e52642  src/common/references/workflows/dispatch.md
-9c6eccb673856377e08d5f3552c3f3b948713778725fc869903909d86067582b  src/common/references/workflows/planning.md
+ed8ac25828bac75164338e1aa7f44eb2401bf578aba908cd0c762f55df17a94c  src/common/references/workflows/planning.md
 31559f7f41303f5ee374216967aad90646c65c2719a632ce675f0ac15d192e2c  src/common/references/workflows/review.md
 90e15d39e438f437ef4ec700991ab419c19bbc62943187232fb45fb468b18606  src/common/references/workflows/revision.md
 6abfc8908898c32dd18e78c6a3bdf627a9c7bde2e182ab56422e5fd49181243c  src/common/references/workflows/writing.md
