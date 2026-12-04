@@ -8,7 +8,7 @@ import shutil
 ROOT = Path(__file__).resolve().parents[1]
 NAMES = ("expand-fiction", "revise-fiction", "review-fiction", "plan-fiction")
 TASKS = {
-    "expand-fiction": ("집필·확장", "writing", ["NE-1.0/MODULES/01_장면과사건_확장.md", "NE-1.0/MODULES/05_시점과문체.md", "NE-1.0/MODULES/07_속도와복선.md", "NE-1.0/VALIDATION/작품_의미검수표.md", "writing-note.md"]),
+    "expand-fiction": ("집필·확장", "writing", ["NE-1.0/MODULES/01_장면과사건_확장.md", "NE-1.0/MODULES/05_시점과문체.md", "NE-1.0/MODULES/07_속도와복선.md", "NE-1.0/VALIDATION/작품_의미검수표.md", "writing-note.md", "NE-1.2/bbw-wg.md", "NE-1.2/review.md", "delivery-guard.md"]),
     "revise-fiction": ("교정·윤문", "revision", ["NE-1.0/MODULES/08_퇴고와원문보존.md", "NE-1.0/MODULES/05_시점과문체.md", "NE-1.0/VALIDATION/작품_의미검수표.md", "writing-note.md"]),
     "review-fiction": ("원문·설정 검수", "review", ["NE-1.0/VALIDATION/작품_의미검수표.md", "NE-1.0/MODULES/08_퇴고와원문보존.md", "NE-1.0/MODULES/05_시점과문체.md"]),
     "plan-fiction": ("기획·정리", "planning", []),

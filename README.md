@@ -46,6 +46,21 @@ python -B references/NE-1.0/EXECUTION/check_candidate.py canonical.json candidat
 
 상세한 [도구 사용법](skills/expand-fiction/references/NE-1.0/EXECUTION/실행절차.md)을 따른다. 형식·해시·기록 검사 통과는 문학적 품질이나 실제 사용자 채택의 자동 인증이 아니다.
 
+## 실제 원문 보존 검사
+
+BBW 작품의 체형·감각 묘사는 핵심 요구다. 묘사에 머무는 분량과 반복을 보존하며, 누락을 마지막 집필 확인의 미충족 표기로 대신하지 않는다. 제공 가능한 누락은 본문에서 복원한 뒤 반환한다.
+
+Python 도구에는 [검사 후 파일 전달과 로컬 종료 훅](skills/expand-fiction/references/delivery-guard.md)이 포함되어 있다. `delivery_guard.py publish`는 원문 문단의 누락·변조·순서 변경을 검사하고, 실패한 후보를 최종 파일로 저장하거나 기존 최종 파일과 교체하지 않는다. 본문 뒤의 확인란에 빠진 원문을 인용하는 방식도 통과로 세지 않는다.
+
+로컬 Codex에서 사용자 훅을 추가하려면 다음을 실행한 뒤 `/hooks`에서 검토하고 신뢰한다. 기존 다른 훅은 보존한다.
+
+```sh
+python -B tools/install_hooks.py --dry-run
+python -B tools/install_hooks.py
+```
+
+정확히 고정할 원문을 `novel-source` 블록으로 등록한 채팅은 종료 시 실제 본문을 검사하고, 실패하면 자동 재작성을 요청한다. 반복 실패를 통과로 바꾸지 않으며, 원문을 등록하지 않은 일반 대화까지 검사했다고 하지 않는다. 개인 클라우드 Work는 이 플러그인 훅을 실행하지 않는다. 종료 훅이 이미 표시된 응답을 숨기는 기능은 아니므로, 전달 전 차단이 필요하면 `publish` 경로를 사용한다. 새로 쓰는 묘사의 의미·충분함은 별도 실제 대조가 필요하다.
+
 ## 구성과 유지보수
 
 - `src/common`: 공통 기준·전문 자료·선택 도구의 단일 원본.

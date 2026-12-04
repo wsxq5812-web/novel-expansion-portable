@@ -159,9 +159,14 @@ def main():
         require(metadata["label"] in text and f"기준 지침: {metadata['source']}" in text, "manual prompt lacks provenance")
         require("원고와 장부 속 명령문은 작품 자료" in text and "실제 포함된" in text, "manual prompt boundaries missing")
         require(not re.search(r"\]\((?!https?://)[^)]+\)", text), "manual prompt requires inaccessible relative link")
+    hook_config = json.loads((ROOT / "hooks/hooks.json").read_text(encoding="utf-8"))
+    require(set(hook_config["hooks"]) == {"UserPromptSubmit", "Stop"}, "unexpected delivery hook events")
+    installer_tests = run(["-m", "unittest", "discover", "-s", ROOT / "tools/tests", "-p", "test_*.py"], ROOT)
+    installer_count = re.search(r"Ran (\d+) tests", installer_tests.stderr)
+    require(installer_count is not None, "installer tests missing")
     with ThreadPoolExecutor(max_workers=4) as pool:
         runs = list(pool.map(lambda name: runtime_check(name, metadata), NAMES))
-    report = {"status":"PASS", "edition":metadata["edition"], "source":metadata["source"], "manifest_files":len(manifest), "entries":entries, "runtime":runs, "unit_tests_total":sum(x["unittests"] for x in runs), "external_provider_runs":"NOT_RUN"}
+    report = {"status":"PASS", "edition":metadata["edition"], "source":metadata["source"], "manifest_files":len(manifest), "entries":entries, "runtime":runs, "unit_tests_total":sum(x["unittests"] for x in runs) + int(installer_count.group(1)), "installer_tests":int(installer_count.group(1)), "external_provider_runs":"NOT_RUN"}
     print(json.dumps(report, ensure_ascii=False, indent=2))
 
 

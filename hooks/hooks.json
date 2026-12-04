@@ -1,0 +1,31 @@
+{
+  "description": "등록된 소설 원문의 실제 보존을 검사합니다. 로컬 Codex 훅을 검토하고 신뢰한 환경에서 사용합니다.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${PLUGIN_ROOT}/skills/expand-fiction/scripts/delivery_guard.py\" hook",
+            "commandWindows": "python -c \"import os,runpy;runpy.run_path(os.path.join(os.environ['PLUGIN_ROOT'],'skills','expand-fiction','scripts','delivery_guard.py'),run_name='__main__')\" hook",
+            "timeout": 30,
+            "statusMessage": "원문 보존 검사 · NE-DELIVERY-1"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${PLUGIN_ROOT}/skills/expand-fiction/scripts/delivery_guard.py\" hook",
+            "commandWindows": "python -c \"import os,runpy;runpy.run_path(os.path.join(os.environ['PLUGIN_ROOT'],'skills','expand-fiction','scripts','delivery_guard.py'),run_name='__main__')\" hook",
+            "timeout": 30,
+            "statusMessage": "원문 보존 검사 · NE-DELIVERY-1"
+          }
+        ]
+      }
+    ]
+  }
+}
